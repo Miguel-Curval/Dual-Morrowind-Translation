@@ -1,10 +1,10 @@
-# Morrowind Dual Language Project
+# Dual Morrowind Translation
 
-This project provides a unified tool for creating dual-language plugins for The Elder Scrolls III: Morrowind.
+DMT for short. This project provides a unified tool for creating dual-language plugins for The Elder Scrolls III: Morrowind.
 
 ## Overview
 
-The tool combines adds a secondary language to Morrowind. It supports both dialogue and books, menus are in the main language.
+The tool adds a secondary language to Morrowind. It supports both dialogue and books, menus are in the main language.
 
 ## Features
 
