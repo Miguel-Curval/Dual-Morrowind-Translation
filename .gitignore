@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# YAMPT Data
+yampt/
+temp_dual_language/
+yampt.log
+
+# OS files
+.DS_Store
+Thumbs.db
