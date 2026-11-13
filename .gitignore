@@ -8,8 +8,8 @@ venv/
 
 # YAMPT Data
 yampt/
-temp_dual_language/
-yampt.log
+dmt-work/
+yampt_*.log
 
 # OS files
 .DS_Store
